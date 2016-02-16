@@ -44,7 +44,7 @@ Most Turkish morphological parsing tools uses an FST (Finite state transducer). 
 
 - Good FST tools were not available for Java.
 - Some FST tools were too low level
-- You cannot modify the search graph at run-time if you use an FST.
+- You cannot modify the search graph at run-time if you use an FST tool.
 
 We instead created a graph programatically. But our design turned out to be complex and inadequate for some exception cases.
 
