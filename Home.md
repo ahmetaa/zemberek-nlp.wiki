@@ -32,7 +32,7 @@ Zemeberek2 code was completely Turkish. It was one of the point that made it att
 
 **What about Libre Office or Lucene-Solr extensions?**
 
-We do not plan to write extensions for external applications now. But it is trivial to write a Turkish stemmer or lemmatizer (There is a [Lucene-Solr Turkish Analysis] (https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
+We do not plan to write extensions for external applications now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis] (https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
 
 **Is Morphological parsing overrated?**
 
