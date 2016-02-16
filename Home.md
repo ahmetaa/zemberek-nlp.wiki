@@ -4,7 +4,7 @@ Welcome to the zemberek-nlp wiki!
 
 **What is the state of project?**
 
-I am no longer working with the project regularly (Neither my brother Mehmet). However, I will continue add features and fix bugs without a timeline.
+Although we (Mehmet and I) are not developing the project regularly, we will continue adding features and fix bugs without a timeline. As always, pull requests are welcome.
 
 **What is the difference between Zemberek2 and Zemberek-nlp**
 
