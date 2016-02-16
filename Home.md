@@ -59,4 +59,4 @@ There are many tools for Turkish NLP available. Some are:
 - Deniz Yüret's deasciifier and disambiguator.
 - Odtü-Sabancı Tree-bank 
 - Ali Ok's parser.
-- Weka and Open-NLP tools can be trained for Turkish.
+- Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
