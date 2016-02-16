@@ -38,7 +38,7 @@ We do not plan to write extensions for external applications now. But it is easy
 
 For many NLP tasks, yes. When you have a lot of data, importance of morphological parsing accuracy diminishes. Often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required. For example, a recent work on [NER for Turkish](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7033101) shows that without any advanced morphological parsing, systems can achieve excellent results. Statistical unsupervised morpheme tools can work quite well for Speech Recognition systems. However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some  see the recent advances in neural networks as the dawn of unsupervised methods where tools like deterministic morphological parsing have little importance.
 
-**Why don't you use an FST?**
+**Why don't you use an FST tool?**
 
 Most Turkish morphological parsing tools use an FST (Finite state transducer). Oflazer, Sak and Çöltekin uses this approach. FST greatly simplifies the parser and it is very fast. However, we did not go that route because: 
 
