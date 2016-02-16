@@ -48,7 +48,7 @@ Most Turkish morphological parsing tools uses an FST (Finite state transducer). 
 
 We instead created a graph programatically. But our design turned out to be inadequate for exception cases and  complex.
 
-** What are the alternatives ? **
+**What are the alternatives ?**
 
 There are many tools for Turkish NLP available. Some are:
 
