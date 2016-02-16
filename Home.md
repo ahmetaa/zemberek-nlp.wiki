@@ -12,7 +12,7 @@ Zemberek2 is no longer maintained. Zemberek-nlp had developed from almost scratc
 
 **Why disambiguation does not work well?**
 
-Current disambiguation mechanism uses an HMM system that uses two language models. However models are trained from a relatively small and noisy corpus. Therefore disambiguation performance is sub-par. We did test a separate Perceptron system and it works much better, but we did not incorporate it to Zemberek system yet. Even we do that, performance will probably not be more than %80. We had some ideas about automatically generating training sets and attacking most ambiguous words, but we could not work on it. 
+Current disambiguation mechanism uses an HMM system that uses two language models. However models are trained from a relatively small and noisy corpus. Therefore disambiguation performance is sub-par. We did test a separate Perceptron system and it works much better, but we have not incorporated it to Zemberek system. Even we do that, performance will probably not be more than %80. We had some ideas about automatically generating training sets and attacking most ambiguous words, but we could not work on it. 
 
 **Can I use it as stemmer-lemmatizer?**
 
