@@ -27,7 +27,8 @@ Yes. https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/m
 Yes. https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java
 
 **Why is the code in English?**
-Zemeberek2 was completely Turkish. It was one of the point that made it attractive for new comers. However, we wanted Zemberek-nlp to be used in global NLP community and academia and therefore used English in the code. Not that it worked out that way, but still we stick to that decision.
+
+Zemeberek2 code was completely Turkish. It was one of the point that made it attractive for new comers. However, we wanted Zemberek-nlp to be used in global NLP community and academia and therefore used English in the code. Not that it worked out that way, but still we stick to that decision.
 
 **What about Libre Office or Lucene-Solr extensions?**
 
@@ -40,7 +41,22 @@ For some NLP tasks, I believe so. When you have a lot of data, importance of mor
 **Why don't you use an FST?**
 
 Most Turkish morphological parsing tools uses an FST (Finite state transducer). Oflazer, Sak and Coltekin uses these approach. FST greatly simplifies the parser and it is very fast. However, we did not go that route because: 
+
 - Good FST tools were not available for Java.
 - Some FST tools were too low level
 - You cannot modify the search graph at run-time if you use an FST.
+
 We instead created a graph programatically. But our design turned out to be inadequate for exception cases and  complex.
+
+** What are the alternatives ? **
+
+There are many tools for Turkish NLP available. Some are:
+
+- Kemal Oflazer's command line parser
+- Haşim Sak's morphological parser and disambiguator.
+- Tr-morph project.
+- ITU Turkish NLP pipeline
+- Deniz Yüret's deasciifier and disambiguator.
+- Odtü-Sabancı Tree-bank 
+- Ali Ok's parser.
+- Weka and Open-NLP tools can be trained for Turkish.
