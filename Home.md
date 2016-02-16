@@ -46,7 +46,7 @@ Most Turkish morphological parsing tools uses an FST (Finite state transducer). 
 - Some FST tools were too low level
 - You cannot modify the search graph at run-time if you use an FST.
 
-We instead created a graph programatically. But our design turned out to be inadequate for exception cases and  complex.
+We instead created a graph programatically. But our design turned out to be complex and inadequate for some exception cases.
 
 **What are the alternatives ?**
 
