@@ -2,7 +2,7 @@ Welcome to the zemberek-nlp wiki!
 
 ## FAQ
 
-**What is the state of project?**
+**What is the state of the project?**
 
 Although we (Mehmet and I) are not developing the project regularly, we will continue adding features and fix bugs without a timeline. As always, pull requests are welcome.
 
