@@ -40,7 +40,7 @@ For some NLP tasks, I believe so. When you have a lot of data, importance of mor
 
 **Why don't you use an FST?**
 
-Most Turkish morphological parsing tools uses an FST (Finite state transducer). Oflazer, Sak and Coltekin uses these approach. FST greatly simplifies the parser and it is very fast. However, we did not go that route because: 
+Most Turkish morphological parsing tools uses an FST (Finite state transducer). Oflazer, Sak and Çöltekin uses these approach. FST greatly simplifies the parser and it is very fast. However, we did not go that route because: 
 
 - Good FST tools were not available for Java.
 - Some FST tools were too low level
