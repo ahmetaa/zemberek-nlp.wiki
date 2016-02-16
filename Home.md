@@ -31,9 +31,16 @@ Zemeberek2 was completely Turkish. It was one of the point that made it attracti
 
 **What about Libre Office or Lucene-Solr extensions?**
 
-We do not plan to write extensions for external applications now. But it is trivial to write a Turkish stemmer or lemmatizer. 
+We do not plan to write extensions for external applications now. But it is trivial to write a Turkish stemmer or lemmatizer. For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
 
 **Is Morphological parsing overrated?**
 
 For some NLP tasks, I believe so. When you have a lot of data, importance of morphological parsing accuracy diminishes. Often, tools like Zemberek is only used for lemmatizing and stemming. Even no deterministic morphology tools are required sometimes. For example, a recent work on [Ner for Turkish](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7033101) showed without any advanced morphological parsing, systems can achieve excellent results. Statistical unsupervised morpheme tools can work quite well for Speech Recognition systems. However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some  see the recent advances in neural networks as the dawn of unsupervised methods where tools like deterministic morphological parsing has little importance.
 
+**Why don't you use an FST?**
+
+Most Turkish morphological parsing tools uses an FST (Finite state transducer). Oflazer, Sak and Coltekin uses these approach. FST greatly simplifies the parser and it is very fast. However, we did not go that route because: 
+- Good FST tools were not available for Java.
+- Some FST tools were too low level
+- You cannot modify the search graph at run-time if you use an FST.
+We instead created a graph programatically. But our design turned out to be inadequate for exception cases and  complex.
