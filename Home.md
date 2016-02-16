@@ -20,11 +20,11 @@ Yes, it is trivial to access stem and lemmas from the parse result. However, for
 
 **Can I add a new dictionary item programatically?**
 
-Yes. https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/AddNewDictionaryItem.java
+[Yes.](https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/AddNewDictionaryItem.java) 
 
 **Can I generate words?**
 
-Yes. https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java
+[Yes.] (https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java)
 
 **Why is the code in English?**
 
