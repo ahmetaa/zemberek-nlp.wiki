@@ -55,8 +55,8 @@ There are many tools for Turkish NLP available. Some are:
 - Kemal Oflazer's command line parser
 - Haşim Sak's morphological parser and disambiguator.
 - Tr-morph project.
+- Ali Ok's parser.
 - ITU Turkish NLP pipeline
 - Deniz Yüret's deasciifier and disambiguator.
 - Odtü-Sabancı Tree-bank 
-- Ali Ok's parser.
 - Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
