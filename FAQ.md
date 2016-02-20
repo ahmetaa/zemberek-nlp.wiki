@@ -6,11 +6,11 @@ Although we (Mehmet and I) are not developing the project regularly, we will con
 
 Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. We aimed to fix all those issues with Zemberek-nlp and succeeded some of it. But unfortunately complexity of the code is a major issue that has hindered the development.
 
-**Why disambiguation does not work well?**
+**Why is disambiguation not working well?**
 
 Current disambiguation mechanism uses an HMM system that uses two language models. However models are trained from a relatively small and noisy corpus. Therefore disambiguation performance is sub-par. We did test a separate Perceptron system and it works much better, but we have not incorporated it to Zemberek system. Even we do that, performance will probably not be satisfactory. We had some ideas about automatically generating training sets and attacking most ambiguous words, but we could not work on it. 
 
-**Can I use it as stemmer-lemmatizer?**
+**Can I use it as a stemmer-lemmatizer?**
 
 Yes, it is trivial to access stem and lemmas from the parse result. However, for correct stemming you need good disambiguation.
 
