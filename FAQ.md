@@ -22,6 +22,19 @@ Yes, it is trivial to access stem and lemmas from the parse result. However, for
 
 [Yes.] (https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java)
 
+**Where is word suggestion functionality?**
+
+Currently zemberek-nlp does not offer morphological suggestion functionality. For a workaround, a word list can be generated from a large Turkish corpus by using zemberek for selecting correct words. Afterwards a simple edit distance check can be used for spell suggestion functionality (Such as [Peter Norvig's spelling corrector] (http://norvig.com/spell-correct.html) or [ahmetaa's leblebi] (https://github.com/ahmetaa/leblebi)). 
+Naturally because of Turkish's sparsity words that do not exist in word list will not be suggested. 
+
+**Where is deasciifier functionality?**
+
+Currently zemberek-nlp does not offer deasciifier functionality. But there are several applications available in internet that use Deniz Yuret's deasciifier algorithm .
+
+**Can I detect languages?**
+
+Zemberek-nlp itself does not provide this functionality. But there are several libraries are available for this. Such as  [language-detector] (https://github.com/optimaize/language-detector) or [lang-id] (https://github.com/ahmetaa/lang-id). Lang-id developed by ahmetaa and uses some zemberek core classes.
+
 **Why is the code in English?**
 
 Zemeberek2 code was completely Turkish. It was one of the point that made it attractive for new comers. However, we wanted Zemberek-nlp to be used in global NLP community and academia and therefore used English in the code. Not that it worked out that way, but still we stick to that decision.
