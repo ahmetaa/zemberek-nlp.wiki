@@ -1,6 +1,6 @@
 **What is the state of the project?**
 
-Although we (Mehmet and I) are not developing the project regularly, we will continue adding features and fix bugs without a timeline. As always, pull requests are welcome.
+Although project is not updated regularly, we will continue adding features and fix bugs without a timeline. As always, pull requests are welcome.
 
 **What is the difference between Zemberek2 and Zemberek-nlp**
 
