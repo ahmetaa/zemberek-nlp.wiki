@@ -69,3 +69,7 @@ There are many tools for Turkish NLP available. Some are:
 - Deniz Yüret's deasciifier and disambiguator.
 - Odtü-Sabancı Tree-bank 
 - Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
+
+**What does Zemberek mean?**
+
+Zemberek is the main spring of a watch. Comes from Persian word "zanbūrak زنبورك", meaning "little bee".
