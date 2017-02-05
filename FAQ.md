@@ -4,7 +4,7 @@ We will try making a new release every 6-8 weeks if possible. As always, pull re
 
 **What is the difference between Zemberek2 and Zemberek-nlp**
 
-Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. We aimed to fix all those issues with Zemberek-nlp and succeeded some of it. But unfortunately complexity of the code is a major issue that has hindered the development. We are working on simplification.
+Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. We aimed to fix all those issues with Zemberek-nlp and succeeded some of it. But unfortunately complexity of the code is a major issue that has hindered the development. We are working on simplifying the code and adding new functionality.
 
 **Why is disambiguation not working well?**
 
