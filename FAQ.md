@@ -24,8 +24,7 @@ Yes, it is trivial to access stem and lemmas from the parse result. However, for
 
 **Where is word suggestion functionality?**
 
-Currently zemberek-nlp does not offer morphological suggestion functionality. For a workaround, a word list can be generated from a large Turkish corpus by using zemberek for selecting correct words. Afterwards a simple edit distance check can be used for spell suggestion functionality (Such as [Peter Norvig's spelling corrector] (http://norvig.com/spell-correct.html) or [ahmetaa's leblebi] (https://github.com/ahmetaa/leblebi)). 
-Naturally because of Turkish's sparsity words that do not exist in word list will not be suggested. 
+Currently zemberek-nlp does not offer a good spelling functionality. But we plan to provide some functionality for this. Plase check releases for [normalization module] (https://github.com/ahmetaa/zemberek-nlp/tree/master/normalization). Currently it provides a dictionary based fast distance matching function. 
 
 **Where is deasciifier functionality?**
 
