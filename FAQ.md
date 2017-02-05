@@ -1,6 +1,6 @@
 **What is the state of the project?**
 
-Although project is not updated regularly, we will continue adding features and fix bugs without a timeline. As always, pull requests are welcome.
+We will try making a new release every 6-8 weeks if possible. As always, pull requests are welcome.
 
 **What is the difference between Zemberek2 and Zemberek-nlp**
 
