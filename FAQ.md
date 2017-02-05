@@ -4,11 +4,11 @@ Although project is not updated regularly, we will continue adding features and 
 
 **What is the difference between Zemberek2 and Zemberek-nlp**
 
-Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. We aimed to fix all those issues with Zemberek-nlp and succeeded some of it. But unfortunately complexity of the code is a major issue that has hindered the development.
+Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. We aimed to fix all those issues with Zemberek-nlp and succeeded some of it. But unfortunately complexity of the code is a major issue that has hindered the development. We are working on simplification.
 
 **Why is disambiguation not working well?**
 
-Current disambiguation mechanism uses an HMM system that uses two language models. However models are trained from a relatively small and noisy corpus. Therefore disambiguation performance is sub-par. We did test a separate Perceptron system and it works much better, but we have not incorporated it to Zemberek system. Even we do that, performance will probably not be satisfactory. We had some ideas about automatically generating training sets and attacking most ambiguous words, but we could not work on it. 
+Current disambiguation mechanism uses an HMM system that uses two language models. However models are trained from a relatively small and noisy corpus. Therefore disambiguation performance is sub-par. We did test a separate Perceptron system and it works much better, but we have not incorporated it to Zemberek system. Even we do that, performance will probably not be satisfactory. Hopefully we will come with a good solution in near-future releases.
 
 **Can I use it as a stemmer-lemmatizer?**
 
@@ -33,7 +33,7 @@ Currently zemberek-nlp does not offer deasciifier functionality. But there are s
 
 **Can I detect languages?**
 
-Zemberek-nlp itself does not provide this functionality. But there are several libraries are available for this. Such as  [language-detector] (https://github.com/optimaize/language-detector) or [lang-id] (https://github.com/ahmetaa/lang-id). Lang-id developed by ahmetaa and uses some zemberek core classes.
+Yes. Use [lang-id] (https://github.com/ahmetaa/zemberek-nlp/tree/master/lang-id) module for this. There are also alternatives like [language-detector] (https://github.com/optimaize/language-detector).
 
 **Why is the code in English?**
 
@@ -43,9 +43,9 @@ Zemeberek2 code was completely Turkish. It was one of the point that made it att
 
 We do not plan to write extensions for external applications now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis] (https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
 
-**Is Morphological parsing overrated?**
+**Is Morphological analysis overrated?**
 
-For many NLP tasks, yes. When you have a lot of data, importance of morphological parsing accuracy diminishes. Often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required. For example, a recent work on [NER for Turkish](http://ieeexplore.ieee.org/stamp/stamp.jsp?arnumber=7033101) shows that without any advanced morphological parsing, systems can achieve excellent results. Statistical unsupervised morpheme tools can work quite well for Speech Recognition systems. However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some  see the recent advances in neural networks as the dawn of unsupervised methods where tools like deterministic morphological parsing have little importance.
+For some NLP tasks, when you have a lot of data, importance of morphological analysis accuracy diminishes. For such cases often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required or unsupervised morphology tools suffice (like Speech Recognition systems). However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some consider the recent advances in neural networks as the dawn of unsupervised methods which will reduce the value of tools like deterministic morphological analysis for practical applications.
 
 **Why don't you use an FST tool?**
 
@@ -64,12 +64,12 @@ There are many tools for Turkish NLP available. Some are:
 - Kemal Oflazer's command line parser
 - Haşim Sak's morphological parser and disambiguator.
 - Tr-morph project.
-- Ali Ok's parser.
+- Ali Ok's excellent TR-NLTK-Java code.
 - ITU Turkish NLP pipeline
 - Deniz Yüret's deasciifier and disambiguator.
 - Odtü-Sabancı Tree-bank 
 - Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
 
-**What does Zemberek mean?**
+**Why word "Zemberek"?**
 
-Zemberek is the main spring of a watch. Comes from Persian word "zanbūrak زنبورك", meaning "little bee".
+Zemberek is the main spring of a watch. It comes from Persian word "zanbūrak زنبورك", meaning "little bee". Watchmaking is in our family history. Long ago @mdakin picked this word as it sounds funny/interesting.
