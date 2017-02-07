@@ -71,4 +71,4 @@ There are many tools for Turkish NLP available. Some are:
 
 **Why word "Zemberek"?**
 
-Zemberek is the main spring of a watch. It comes from Persian word "zanbūrak زنبورك", meaning "little bee". Watchmaking is in our family history. Long ago @mdakin picked this word as it sounds funny/interesting.
+Zemberek is the main spring of a watch. It comes from Persian word "zanbūrak زنبورك", meaning "little bee". Watch-repairing runs in our family. Long ago @mdakin picked this word as it sounds funny/interesting.
