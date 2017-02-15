@@ -42,6 +42,10 @@ Zemeberek2 code was completely Turkish. It was one of the point that made it att
 
 We do not plan to write extensions for external applications now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis] (https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
 
+**Can I use it in Android?**
+
+It is possible in theory, but there may be problems. Library is more suitable for server or desktop usage in it's current state. We have not made memory optimizations in the code yet (caching consumes a lot of memory and analysis return objects are unnecessarily heavy). Besides, because Java-8 is required it may not work in old versions of Android directly.
+
 **Is Morphological analysis overrated?**
 
 For some NLP tasks, when you have a lot of data, importance of morphological analysis accuracy diminishes. For such cases often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required or unsupervised morphology tools suffice (like Speech Recognition systems). However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some consider the recent advances in neural networks as the dawn of unsupervised methods which will reduce the value of tools like deterministic morphological analysis for practical applications.
