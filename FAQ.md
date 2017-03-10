@@ -74,6 +74,7 @@ There are many tools for Turkish NLP available. Some are:
 - Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
 
 **I want to know about Turkish Morphology**
+
 There are many books available for Turkish Grammar. There is also a slightly outdated documentation with perspective of Zemberek developers available [here] (https://docs.google.com/document/d/1bUW6i5KrjkeID8GD7rs8tbGWapZooLmt2gmdAUvPHW8) .
 
 **Why word "Zemberek"?**
