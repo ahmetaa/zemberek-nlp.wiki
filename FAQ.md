@@ -73,6 +73,9 @@ There are many tools for Turkish NLP available. Some are:
 - Odtü-Sabancı Tree-bank 
 - Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
 
+**I want to know about Turkish Morphology**
+There are many books available for Turkish Grammar. There is also a slightly outdated documentation with perspective of Zemberek developers available [here] (https://docs.google.com/document/d/1bUW6i5KrjkeID8GD7rs8tbGWapZooLmt2gmdAUvPHW8) .
+
 **Why word "Zemberek"?**
 
 Zemberek is the main spring of a watch. It comes from Persian word "zanbūrak زنبورك", meaning "little bee". Watch-repairing runs in our family. Long ago @mdakin picked this word as it sounds funny/interesting.
