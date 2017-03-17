@@ -20,11 +20,11 @@ Yes, it is trivial to access stem and lemmas from the parse result. However, for
 
 **Can I generate words?**
 
-[Yes.] (https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java)
+[Yes.](https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java)
 
 **Where is word suggestion functionality?**
 
-Currently zemberek-nlp does not offer a good spelling functionality. But we plan to provide some functionality for this. Plase check releases for [normalization module] (https://github.com/ahmetaa/zemberek-nlp/tree/master/normalization). Currently it provides a dictionary based fast distance matching function. 
+Currently zemberek-nlp does not offer a good spelling functionality. But we plan to provide some functionality for this. Plase check releases for [normalization module](https://github.com/ahmetaa/zemberek-nlp/tree/master/normalization). Currently it provides a dictionary based fast distance matching function. 
 
 **Where is deasciifier functionality?**
 
@@ -32,7 +32,7 @@ Currently zemberek-nlp does not offer deasciifier functionality. But there are s
 
 **Can I detect languages?**
 
-Yes. Use [lang-id] (https://github.com/ahmetaa/zemberek-nlp/tree/master/lang-id) module for this. There are also alternatives like [language-detector] (https://github.com/optimaize/language-detector).
+Yes. Use [lang-id](https://github.com/ahmetaa/zemberek-nlp/tree/master/lang-id) module for this. There are also alternatives like [language-detector](https://github.com/optimaize/language-detector).
 
 **Why is the code in English?**
 
@@ -40,7 +40,7 @@ Zemeberek2 code was completely Turkish. It was one of the point that made it att
 
 **What about Libre Office or Lucene-Solr extensions?**
 
-We do not plan to write extensions for external applications now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis] (https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
+We do not plan to write extensions for external applications now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis](https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
 
 **Can I use it in Android?**
 
@@ -75,7 +75,7 @@ There are many tools for Turkish NLP available. Some are:
 
 **I want to know about Turkish Morphology**
 
-There are many books available for Turkish Grammar. There is also a slightly outdated documentation with perspective of Zemberek developers available [here] (https://docs.google.com/document/d/1bUW6i5KrjkeID8GD7rs8tbGWapZooLmt2gmdAUvPHW8) .
+There are many books available for Turkish Grammar. There is also a slightly outdated documentation with perspective of Zemberek developers available [here](https://docs.google.com/document/d/1bUW6i5KrjkeID8GD7rs8tbGWapZooLmt2gmdAUvPHW8) .
 
 **Why word "Zemberek"?**
 
