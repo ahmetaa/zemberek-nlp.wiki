@@ -24,7 +24,7 @@ Yes, it is trivial to access stem and lemmas from the parse result. However, for
 
 **Where is word suggestion functionality?**
 
-Currently zemberek-nlp does not offer a good spelling functionality. But we plan to provide some functionality for this. Plase check releases for [normalization module](https://github.com/ahmetaa/zemberek-nlp/tree/master/normalization). Currently it provides a dictionary based fast distance matching function. 
+After version 0.11.0 there is a simple spelling functionality available in [normalization module](https://github.com/ahmetaa/zemberek-nlp/tree/master/normalization). 
 
 **Where is deasciifier functionality?**
 
