@@ -48,7 +48,7 @@ It is possible in theory, but there may be problems. Library is more suitable fo
 
 **Is Morphological analysis overrated?**
 
-For some NLP tasks, when you have a lot of data, importance of morphological analysis accuracy diminishes. For such cases often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required or unsupervised morphology tools suffice (like Speech Recognition systems). However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some consider the recent advances in neural networks as the dawn of unsupervised methods which will reduce the value of tools like deterministic morphological analysis for practical applications.
+For some NLP tasks, when you have a lot of data, importance of morphological analysis accuracy diminishes. For such cases often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required or unsupervised morphology tools suffice (like Speech Recognition systems). However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some consider the recent advances in neural networks as the dawn of unsupervised methods which will reduce the value of tools like rule based morphological analysis for practical applications.
 
 **Why don't you use an FST tool?**
 
