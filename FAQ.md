@@ -32,7 +32,7 @@ Currently zemberek-nlp does not offer deasciifier functionality. But there are s
 
 **Can I detect languages?**
 
-Yes. Use [lang-id](https://github.com/ahmetaa/zemberek-nlp/tree/master/lang-id) module for this. There are also alternatives like [language-detector](https://github.com/optimaize/language-detector).
+Yes. Use [lang-id](https://github.com/ahmetaa/zemberek-nlp/tree/master/lang-id) module for this. There are also alternatives like [language-detector](https://github.com/optimaize/language-detector). Keep in mind that this module is for detecting the language of text with reasonable character count (usually more than 20 characters). It is usually not suitable for detecting the language of individual words. 
 
 **Why is the code in English?**
 
