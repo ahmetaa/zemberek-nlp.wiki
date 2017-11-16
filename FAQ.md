@@ -80,4 +80,4 @@ There are many books available for Turkish Grammar. There is also a slightly out
 
 **Why word "Zemberek"?**
 
-Zemberek is the main spring of a watch. It comes from Persian word "zanbūrak زنبورك", meaning "little bee". Watch-repairing runs in our family. Long ago @mdakin picked this word as it sounds funny/interesting.
+Zemberek is the main spring of a watch. It comes from Persian word "zanbūrak زنبورك", meaning "little bee".  Long ago @mdakin picked this word as it sounds funny/interesting.
