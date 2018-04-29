@@ -4,11 +4,11 @@ We will try making a new release every 6-8 weeks if possible. As always, pull re
 
 **What is the difference between Zemberek2 and Zemberek-nlp**
 
-Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. We aimed to fix all those issues with Zemberek-nlp and succeeded some of it. But unfortunately complexity of the code is a major issue that has hindered the development. We are working on simplifying the code and adding new functionality.
+Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-nlp is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. Hopefully Zemberek-nlp will address all those issues.
 
 **Why is disambiguation not working well?**
 
-Current disambiguation mechanism uses an HMM system that uses two language models. However models are trained from a relatively small and noisy corpus. Therefore disambiguation performance is sub-par. We did test a separate Perceptron system and it works much better, but we have not incorporated it to Zemberek system. Even we do that, performance will probably not be satisfactory. Hopefully we will come with a good solution in near-future releases.
+As of version 0.12.0, morphological ambiguity resolution mechanism uses an Averaged Perceptron based algorithm. This mechanism must be trained with hand tagged sentences. For now we use a rule based system to generate data for training. Therefore current system may not perform well. But we expect to improve it quickly by adding semi-automatic training data. 
 
 **Can I use it as a stemmer-lemmatizer?**
 
@@ -16,11 +16,11 @@ Yes, it is trivial to access stem and lemmas from the parse result. However, for
 
 **Can I add a new dictionary item programatically?**
 
-[Yes.](https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/AddNewDictionaryItem.java) 
+[Yes.](https://github.com/ahmetaa/zemberek-nlp/blob/master/examples/src/main/java/zemberek/examples/morphology/AddNewDictionaryItem.java) 
 
 **Can I generate words?**
 
-[Yes.](https://github.com/ahmetaa/turkish-nlp-examples/blob/master/src/main/java/morphology/ChangeStem.java)
+[Yes.](https://github.com/ahmetaa/zemberek-nlp/blob/master/examples/src/main/java/zemberek/examples/morphology/GenerateWords.java)
 
 **Where is word suggestion functionality?**
 
@@ -40,15 +40,13 @@ Zemeberek2 code was completely Turkish. It was one of the point that made it att
 
 **What about Libre Office or Lucene-Solr extensions?**
 
-We do not plan to write extensions for external applications now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis](https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). For LibreOffice, perhaps updating tr-spell with a really large corpus is a better idea.  
+We do not have extensions for external applications for now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis](https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). 
+
+We have a plan to create a LibreOffice extension soon.
 
 **Can I use it in Android?**
 
-It is possible in theory, but there may be problems. Library is more suitable for server or desktop usage in it's current state. We have not made memory optimizations in the code yet (caching consumes a lot of memory and analysis return objects are unnecessarily heavy). Besides, because Java-8 is required it may not work in old versions of Android directly.
-
-**Is Morphological analysis overrated?**
-
-For some NLP tasks, when you have a lot of data, importance of morphological analysis accuracy diminishes. For such cases often, tools like Zemberek are only used for lemmatization and stemming. Sometimes, no morphology tools are required or unsupervised morphology tools suffice (like Speech Recognition systems). However, sparsity of Turkish is still a problem and advanced morphology is still used in some tasks such as Machine Translation, Dependency Parsing and morphological language models. That's said, some consider the recent advances in neural networks as the dawn of unsupervised methods which will reduce the value of tools like rule based morphological analysis for practical applications.
+It is possible in theory, but we have not tried it. Library is more suitable for server or desktop usage in it's current state. 
 
 **Why don't you use an FST tool?**
 
@@ -58,7 +56,7 @@ Most Turkish morphological parsing tools use an FST (Finite state transducer). O
 - Some FST tools were too low level
 - You cannot modify the search graph at run-time if you use an FST tool.
 
-We instead created a graph programatically. But our design turned out to be complex and inadequate for some exception cases.
+Zemberek uses a different approach and uses a graph that is created programatically. It is slower but programming gives more flexibility. 
 
 **What are the alternatives ?**
 
