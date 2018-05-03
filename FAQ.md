@@ -79,3 +79,7 @@ There are many books available for Turkish Grammar. There is also a slightly out
 **Why word "Zemberek"?**
 
 Zemberek is the main spring of a watch in Turkish. Etymologically It comes from Persian word "zanbūrak زنبورك", meaning "little bee".  Long ago @mdakin picked this word as it sounds funny/interesting.
+
+**Who are the one eyed mouse and hamster in the avatars?**
+
+They are Danger Mouse and Penfold from animated series [Danger Mouse - Tehlikeli Fare](https://en.wikipedia.org/wiki/Danger_Mouse_(1981_TV_series)). 
