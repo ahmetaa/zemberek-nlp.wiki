@@ -67,7 +67,7 @@ There are many tools for Turkish NLP available. Some are:
 - Çağrı Çöltekin's [Tr-morph](https://github.com/coltekin/TRmorph).
 - Ali Ok's [trnltk-java](https://github.com/aliok/trnltk-java)
 - [ITU Turkish NLP pipeline](http://tools.nlp.itu.edu.tr/)
-- [TS Corpus](https://tscorpus.com/) provides variety of Turkish linguistic corpora and onlinr NLP tools.
+- [TS Corpus](https://tscorpus.com/) provides variety of Turkish linguistic corpora and online NLP tools.
 - Harun Reşit Zafer's [nuve](https://github.com/hrzafer/nuve)
 - Deniz Yüret's deasciifier and disambiguator.
 - Odtü-Sabancı Tree-bank 
