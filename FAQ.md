@@ -27,7 +27,7 @@ Many Turkish words are highly ambiguous. A single word can have 2 to 10 correct 
     [yarı:Noun] yarı:Noun+A3sg+n:P2sg         (your half)
     [yarı:Adj] yarı:Adj|Zero→Noun+A3sg+n:P2sg (your half, root is adjective)
     [yarın:Adv] yarın:Adv                     (during tomorrow)
-    [yarın:Noun,Time] yarın:Noun+A3sg         (tomorrow) This is the most common usage.
+    [yarın:Noun,Time] yarın:Noun+A3sg         (tomorrow) This is the most common.
     [yarmak:Verb] yar:Verb+Imp+ın:A2pl        (split!)
 
 For resolving ambiguity, a simple machine learning mechanism is trained with hand tagged sentences. It uses context words and their analyses to determine the correct result. 
