@@ -6,13 +6,39 @@ We will try making a new release every 8-10 weeks if possible. As always, pull r
 
 Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-NLP is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. Hopefully Zemberek-nlp will address all those issues.
 
+**What is "Morphological Analysis"?**
+Morphological analysis is used for finding meaningful syntactic parts (Morphemes) of a word. Such as root words and suffixes. For example, "kalemlerimden (from my pencils)" is analyzed as follows in Zemberek:
+
+    [kalem:Noun] kalem:Noun+ler:A3pl+im:P1sg+den:Abl
+
+    [kalem:noun] → root word and root POS.
+    kalem:Noun   → Stem.
+    ler:A3pl     → Plural suffix `A3pl` with form `ler`
+    im:P1sg      → First person singular possessive suffix `P1sg` with form `im`
+    den:Abl      → Ablative suffix `Abl` (from) with form "den" 
+
+Finding morphemes for Turkish is not easy, it requires knowledge of complex phonetic and suffix sequence rules (morphotactics).
+
+**What is a "Morphological Disambiguator"?**
+Many Turkish words are highly ambiguous. A single word can have 2 to 10 correct analyses with different stem and suffixes depending on the context. For example, word "yarın" can be interpreted as follows:
+
+    [yar:Noun] yar:Noun+A3sg+ın:Gen           (cliff's)
+    [yar:Noun] yar:Noun+A3sg+ın:P2sg          (your cliff)
+    [yarı:Noun] yarı:Noun+A3sg+n:P2sg         (your half)
+    [yarı:Adj] yarı:Adj|Zero→Noun+A3sg+n:P2sg (your half, root is adjective)
+    [yarın:Adv] yarın:Adv                     (during tomorrow)
+    [yarın:Noun,Time] yarın:Noun+A3sg         (tomorrow) 
+    [yarmak:Verb] yar:Verb+Imp+ın:A2pl        (split!)
+
+For resolving ambiguity, a simple machine learning mechanism is used trained with hand tagged sentences. It uses context words and their analyses to determine the correct result. 
+
 **Why is disambiguation not working well?**
 
 As of version 0.12.0, morphological ambiguity resolution mechanism uses an Averaged Perceptron based algorithm. This mechanism must be trained with hand tagged sentences. For now we use a rule based system to generate data for training. Therefore current system may not perform well. But we expect to improve it quickly by adding semi-automatic training data. 
 
 **Can I use it as a stemmer-lemmatizer?**
 
-Yes, it is trivial to access stem and lemmas from the parse result. However, for correct stemming you need good disambiguation.
+Yes, it is trivial to access stem and lemmas from the parse result. However, for correct stemming good disambiguation is required.
 
 **Can I add a new dictionary item programatically?**
 
@@ -64,7 +90,7 @@ There are many tools for Turkish NLP available. Some are:
 
 - Kemal Oflazer's command line parser
 - [Haşim Sak's](https://www.cmpe.boun.edu.tr/~hasim/) morphological parser and disambiguator.
-- Çağrı Çöltekin's [Tr-morph](https://github.com/coltekin/TRmorph).
+- Çağrı Çöltekin's [TRmorph](https://github.com/coltekin/TRmorph).
 - Ali Ok's [trnltk-java](https://github.com/aliok/trnltk-java)
 - [ITU Turkish NLP pipeline](http://tools.nlp.itu.edu.tr/)
 - [TS Corpus](https://tscorpus.com/) provides variety of Turkish linguistic corpora and online NLP tools.
