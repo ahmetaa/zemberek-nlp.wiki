@@ -17,6 +17,7 @@ Morphological analysis is used for finding meaningful syntactic parts (Morphemes
     im:P1sg      → First person singular possessive suffix `P1sg` with form `im`
     den:Abl      → Ablative suffix `Abl` (from) with form "den" 
 
+Usually the actual letters of a morpheme, such as "den" in the example above is called "surface form" and representing suffix name "Abl" is called "lexical form".
 Finding morphemes for Turkish is not easy, it requires knowledge of complex phonetic and suffix sequence rules (morphotactics).
 
 **What is "Morphological Disambiguation"?**
