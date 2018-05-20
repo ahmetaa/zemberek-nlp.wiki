@@ -19,7 +19,7 @@ Morphological analysis is used for finding meaningful syntactic parts (Morphemes
 
 Finding morphemes for Turkish is not easy, it requires knowledge of complex phonetic and suffix sequence rules (morphotactics).
 
-**What is a "Morphological Disambiguation"?**
+**What is "Morphological Disambiguation"?**
 Many Turkish words are highly ambiguous. A single word can have 2 to 10 correct analyses with different stem and suffixes depending on the context. For example, word "yarın" can be interpreted as follows:
 
     [yar:Noun] yar:Noun+A3sg+ın:Gen           (cliff's)
