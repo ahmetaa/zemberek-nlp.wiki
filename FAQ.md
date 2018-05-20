@@ -11,8 +11,8 @@ Morphological analysis is used for finding meaningful syntactic parts (Morphemes
 
     [kalem:Noun] kalem:Noun+ler:A3pl+im:P1sg+den:Abl
 
-    [kalem:noun] → lemma and root POS.
-    kalem:Noun   → Stem.
+    [kalem:Noun] → lemma and root POS.
+    kalem:Noun   → Stem. This may be different than lemma.
     ler:A3pl     → Plural suffix `A3pl` with form `ler`
     im:P1sg      → First person singular possessive suffix `P1sg` with form `im`
     den:Abl      → Ablative suffix `Abl` (from) with form "den" 
