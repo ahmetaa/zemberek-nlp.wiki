@@ -30,7 +30,7 @@ Many Turkish words are highly ambiguous. A single word can have 2 to 10 correct 
     [yarın:Noun,Time] yarın:Noun+A3sg         (tomorrow) 
     [yarmak:Verb] yar:Verb+Imp+ın:A2pl        (split!)
 
-For resolving ambiguity, a simple machine learning mechanism is used trained with hand tagged sentences. It uses context words and their analyses to determine the correct result. 
+For resolving ambiguity, a simple machine learning mechanism is trained with hand tagged sentences. It uses context words and their analyses to determine the correct result. 
 
 **Why is disambiguation not working well?**
 
