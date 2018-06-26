@@ -6,8 +6,9 @@
 removed. Check this after implementing Noun-->lI--->Adj work.
 
 0.14.0: Correct. Two analyses.
-    [balkabağı:Noun] balkabak:Noun+A3sg|lı:With→Adj|Zero→Verb+Pres+lar:A3pl
-    [balkabağı:Noun] balkabak:Noun+A3sg|lı:With→Adj|Zero→Noun+lar:A3pl
+    
+      [balkabağı:Noun] balkabak:Noun+A3sg|lı:With→Adj|Zero→Verb+Pres+lar:A3pl
+      [balkabağı:Noun] balkabak:Noun+A3sg|lı:With→Adj|Zero→Noun+lar:A3pl
 
 * imlicitPlural and implicitDative etc. attributes should be added to master dictionary items.
 
@@ -47,8 +48,8 @@ Example: "Bunlar o elmalar.". However this actually generates a lot of ambiguity
 
 * Oflzer accepts 
 
-    bunla =   [(bu:bu) (Pron,Demons;A3sg+Pnon+Inst:nla)]
-    bununla = [(bu:bu) (Pron,Demons;A3sg+Pnon+Inst:nunla)]
+      bunla =   [(bu:bu) (Pron,Demons;A3sg+Pnon+Inst:nla)]
+      bununla = [(bu:bu) (Pron,Demons;A3sg+Pnon+Inst:nunla)]
 
 should there be a `bunla`?
 
@@ -110,49 +111,50 @@ considered as "probability" but surely this will create ambiguity for regular "A
 
 * A3pl causes 4 analysis in Oflazer system:
 
-    "evleri"    
-    ev+Noun+A3pl+Pnon+Acc
-    ev+Noun+A3pl+P3sg+Nom
-    ev+Noun+A3sg+P3pl+Nom
-    ev+Noun+A3pl+P3pl+Nom
+      "evleri"    
+      ev+Noun+A3pl+Pnon+Acc
+      ev+Noun+A3pl+P3sg+Nom
+      ev+Noun+A3sg+P3pl+Nom
+      ev+Noun+A3pl+P3pl+Nom
 
 Should we keep all? We currently do.
 
 * A3pl generates 4 analysis for compounds as well. But they are a little different
     
-    "zeytinyağları"
-    zeytinyağı+Noun+A3sg+P3pl+Nom
-    zeytinyağı+Noun+A3pl+P3sg+Nom
-    zeytinyağı+Noun+A3pl+P3pl+Nom
-    zeytinyağı+Noun+A3pl+Pnon+Nom // This one seems to be the different one. Perhaps here because
+      "zeytinyağları"
+      zeytinyağı+Noun+A3sg+P3pl+Nom
+      zeytinyağı+Noun+A3pl+P3sg+Nom
+      zeytinyağı+Noun+A3pl+P3pl+Nom
+      zeytinyağı+Noun+A3pl+Pnon+Nom // This one seems to be the different one. Perhaps here because
 
 * Inf1 -> Noun -> Verb may contain false positives.
 
-    aramaktayım ->  has ara:Verb + mak:Inf1 + Noun + A3sg + Pnon + ta:Loc + Zero + Verb + Pres + yım:A1sg 
-    yazmalıyım -> yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Verb + Pres + yım:A1sg
-    yazmalıyız -> yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Verb + Pres + yız:A1pl
+      aramaktayım ->  has ara:Verb + mak:Inf1 + Noun + A3sg + Pnon + ta:Loc + Zero + Verb + Pres + yım:A1sg 
+      yazmalıyım -> yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Verb + Pres + yım:A1sg
+      yazmalıyız -> yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Verb + Pres + yız:A1pl
 
 false positive? Oflazer accepts.
 
-    yazmalılar:
-    yaz:Verb + malı:Neces + lar:A3pl
-    yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Verb + Pres + lar:A3pl
-    yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Noun + lar:A3pl + Pnon + Nom
+      yazmalılar:
+      yaz:Verb + malı:Neces + lar:A3pl
+      yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Verb + Pres + lar:A3pl
+      yaz:Verb + ma:Inf2 + Noun + A3sg + Pnon + Nom + lı:With + Adj + Zero + Noun + lar:A3pl + Pnon + Nom
 
 three solution is too much. Ofalzer offers:
 
-    yaz+Verb+Pos+Neces+A3pl
-    yaz+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Nom^DB+Adj+With^DB+Noun+Zero+A3pl+Pnon+Nom
+      yaz+Verb+Pos+Neces+A3pl
+      yaz+Verb+Pos^DB+Noun+Inf2+A3sg+Pnon+Nom^DB+Adj+With^DB+Noun+Zero+A3pl+Pnon+Nom
 
 
 for "okumayacak" oflazer offers:
-    okumayacak oku+Verb+Neg+Fut+A3sg
-    okumayacak oku+Verb+Neg^DB+Adj+FutPart+Pnon  <-- This is odd. Oflzer normally does not
+
+      okumayacak oku+Verb+Neg+Fut+A3sg
+      okumayacak oku+Verb+Neg^DB+Adj+FutPart+Pnon  <-- This is odd. Oflzer normally does not
 use possesive suffixes with Adjectives. First a noun derivation occurs. Same goes for
-    "okumayacağım"
-    okumayacağım oku+Verb+Neg+Fut+A1sg
-    okumayacağım oku+Verb+Neg^DB+Adj+FutPart+P1sg
-    okumayacağım oku+Verb+Neg^DB+Noun+FutPart+A3sg+P1sg+Nom
+      "okumayacağım"
+      okumayacağım oku+Verb+Neg+Fut+A1sg
+      okumayacağım oku+Verb+Neg^DB+Adj+FutPart+P1sg
+      okumayacağım oku+Verb+Neg^DB+Noun+FutPart+A3sg+P1sg+Nom
 
 * Do not allow Verb+PastPart->Noun->Verb+Pres+A1pl for "okumadığım"
 
@@ -232,10 +234,10 @@ for some words like letter pronunciations.
 
 * should we accept:
 
-   birbirlerimize
-   birbirlerimizin
-   birbirlerinize
-   birbirlerinizin
+     birbirlerimize
+     birbirlerimizin
+     birbirlerinize
+     birbirlerinizin
 
 * Consider adding "'" to analysis.
 
@@ -243,9 +245,9 @@ for some words like letter pronunciations.
 enpty Reciprocal suffix. However, this may cause some extra ambiguity because we also allow
 actual reciprocal suffix to root forms. For example:
 
-    dövüşmek [A:Reciprocal]
-    dövüştük -> dövüş + Recip + ...
-    dövüştük -> döv + üş:Recip + ...
+      dövüşmek [A:Reciprocal]
+      dövüştük -> dövüş + Recip + ...
+      dövüştük -> döv + üş:Recip + ...
 
 Therefore probably we need to ass "NonReciprocal" attribute to "dövmek"
 Also some verbs should not get Reciprocal suffix and needs to be marked with "NonReciprocal"
@@ -253,15 +255,15 @@ Also some verbs should not get Reciprocal suffix and needs to be marked with "No
 * consider adding "giller" as a derivative suffix.
 
 * Second is not correct.
-    alçaklıktır
-    [alçak:Adj] alçak:Adj|lık:Ness→Noun+A3sg+Pnon+Nom|Zero→Verb+Pres+A3sg+tır:Cop
-    [alçak:Adj] alçak:Adj|Zero→Noun+A3sg+Pnon+Nom|lık:Ness→Noun+A3sg+Pnon+Nom|Zero→Verb+Pres+A3sg+tır:Cop
+      alçaklıktır
+      [alçak:Adj] alçak:Adj|lık:Ness→Noun+A3sg+Pnon+Nom|Zero→Verb+Pres+A3sg+tır:Cop
+      [alçak:Adj] alçak:Adj|Zero→Noun+A3sg+Pnon+Nom|lık:Ness→Noun+A3sg+Pnon+Nom|Zero→Verb+Pres+A3sg+tır:Cop
 
 * bununla -> not working. Oflazer:
-     bunla
-     bunla bu+Pron+Demons+A3sg+Pnon+Ins
-     bununla
-     bununla bu+Pron+Demons+A3sg+Pnon+Ins
+       bunla
+       bunla bu+Pron+Demons+A3sg+Pnon+Ins
+       bununla
+       bununla bu+Pron+Demons+A3sg+Pnon+Ins
 
 * iseniz  [imek:Verb] i:Verb+se:Desr+niz:A2pl <-- wrong. +Verb+Pos+Cond+A2pl
 
@@ -269,8 +271,8 @@ needs to connect to noun->verb root.
 
 * Camii'ne  <--- P3sg+Dat missing.
 
-     [Camii:Noun,Prop] camii:Noun+A3sg+n:P2sg+e:Dat-
-     [camii:Noun] camii:Noun+A3sg+n:P2sg+e:Dat-
+       [Camii:Noun,Prop] camii:Noun+A3sg+n:P2sg+e:Dat-
+       [camii:Noun] camii:Noun+A3sg+n:P2sg+e:Dat-
 
 * Equ should not be allowed for proper nouns.
 
@@ -286,8 +288,8 @@ needs to connect to noun->verb root.
 
 *  "vazgeçilmezi" seems ok but not sure if it can be generalized.
     
-    beklemedeyiz
-    bilmezden
+      beklemedeyiz
+      bilmezden
 
 * odalar
 
@@ -297,21 +299,21 @@ needs to connect to noun->verb root.
 
 * for "üzeri" Oflazer only offers "üzer+Noun+A3sg+P3sg+Nom" but zemebrek has 2 parses  
 
-    [üzeri:Noun] üzeri:Noun+A3sg
-    [üzeri:Noun] üzeri:Noun+A3sg+P3sg
+      [üzeri:Noun] üzeri:Noun+A3sg
+      [üzeri:Noun] üzeri:Noun+A3sg+P3sg
 
 * also similarly zemberek offers 3 parses of zeytinyağına
 
-    zeytinyağına
-    [zeytinyağı:Noun] zeytinyağı:Noun+A3sg+na:Dat
-    [zeytinyağı:Noun] zeytinyağı:Noun+A3sg+n:P2sg+a:Dat
-    [zeytinyağı:Noun] zeytinyağı:Noun+A3sg+P3sg+na:Dat
+      zeytinyağına
+      [zeytinyağı:Noun] zeytinyağı:Noun+A3sg+na:Dat
+      [zeytinyağı:Noun] zeytinyağı:Noun+A3sg+n:P2sg+a:Dat
+      [zeytinyağı:Noun] zeytinyağı:Noun+A3sg+P3sg+na:Dat
 
 but Oflazer offers 2
 
-    zeytinyağına
-    zeytinyağına zeytinyağı+Noun+A3sg+P2sg+Dat
-    zeytinyağına zeytinyağı+Noun+A3sg+P3sg+Dat
+      zeytinyağına
+      zeytinyağına zeytinyağı+Noun+A3sg+P2sg+Dat
+      zeytinyağına zeytinyağı+Noun+A3sg+P3sg+Dat
 
 * Provide a common sanitation method for corpora sentences.
     replace \\s, u00a0 and u200b with single space,
