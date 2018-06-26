@@ -1,9 +1,17 @@
 * is "balkabakçık" correct?
 
+0.14.0: Correct. Analysis = [balkabağı:Noun] balkabak:Noun+A3sg|çık:Dim→Noun+A3sg 
+
 *  "balkabaklılar" -> current mechanism will fail. After derivation, some root attributes should be
 removed. Check this after implementing Noun-->lI--->Adj work.
 
+0.14.0: Correct. Two analyses.
+    [balkabağı:Noun] balkabak:Noun+A3sg|lı:With→Adj|Zero→Verb+Pres+lar:A3pl
+    [balkabağı:Noun] balkabak:Noun+A3sg|lı:With→Adj|Zero→Noun+lar:A3pl
+
 * imlicitPlural and implicitDative etc. attributes should be added to master dictionary items.
+
+0.14.0: This is mostly done. However, allowing surface plural suffixes for imlicitPlural words may be a good idea. 
 
 * Consider adding Conditions.containsAny() and Conditions.containsNone() for a group of conditions.
 
