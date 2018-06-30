@@ -7,6 +7,7 @@ We will try making a new release every 8-10 weeks if possible. As always, pull r
 Morphological alaysis and generation tool [Zemberek2](https://github.com/ahmetaa/zemberek) is no longer maintained. Zemberek-NLP is developed from almost scratch and shares almost no code with Zemberek2. There were several shortcomings of Zemberek2 such as: Too strict parsing, incompatible formatting, weak dictionary, complex code, slowness, no disambiguation. Hopefully Zemberek-nlp will address all those issues.
 
 **What is "Morphological Analysis"?**
+
 Morphological analysis is used for finding meaningful syntactic parts (Morphemes) of a word. Such as root words and suffixes. For example, "kalemlerimden (from my pencils)" is analyzed as follows in Zemberek:
 
     [kalem:Noun] kalem:Noun+ler:A3pl+im:P1sg+den:Abl
@@ -21,6 +22,7 @@ Usually the actual letters of a morpheme, such as `den` in the example above is 
 Finding morphemes for Turkish computationally is not easy, such system requires knowledge of complex phonetic and hand crafted suffix sequence rules (morphotactics).
 
 **What is "Morphological Disambiguation"?**
+
 Many Turkish words are highly ambiguous. A single word can have 2 to 10 correct analyses with different stem and suffixes depending on the context. For example, word "yarın" can be interpreted as follows:
 
     [yar:Noun] yar:Noun+A3sg+ın:Gen           (cliff's)
