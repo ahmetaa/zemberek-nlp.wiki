@@ -35,7 +35,7 @@ For resolving ambiguity, a simple machine learning mechanism is trained with han
 
 **Why is disambiguation not working well?**
 
-As of version 0.12.0, morphological ambiguity resolution mechanism uses an Averaged Perceptron based algorithm. This mechanism must be trained with hand tagged sentences. For now we use a rule based system to generate data for training. Therefore current system may not perform well. But we expect to improve it quickly by adding semi-automatic training data. 
+Disambiguation mechanism requires a lot of training data. As od 0.14.0, performance if the disambiguation mechanism is much improved. If possible, switch to 0.14.0 or higher versions. We expect to improve the quality in further versions. 
 
 **Can I use it as a stemmer-lemmatizer?**
 
