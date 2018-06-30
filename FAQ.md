@@ -67,6 +67,8 @@ Yes. Use [lang-id](https://github.com/ahmetaa/zemberek-nlp/tree/master/lang-id) 
 
 Zemeberek2 code was completely Turkish. It was one of the point that made it attractive for new comers. However, we wanted Zemberek-nlp to be used in global NLP community and academia and therefore used English in the code. Not that it worked out that way, but still we stick to that decision.
 
+But feel free to use Turkish in issue section.
+
 **What about Libre Office or Lucene-Solr extensions?**
 
 We do not have extensions for external applications for now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis](https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). 
