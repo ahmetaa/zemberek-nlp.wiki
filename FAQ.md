@@ -37,7 +37,7 @@ For resolving ambiguity, a simple machine learning mechanism is trained with han
 
 **Why is disambiguation not working well?**
 
-Disambiguation mechanism requires a lot of training data. As od 0.14.0, performance if the disambiguation mechanism is much improved. If possible, switch to 0.14.0 or higher versions. We expect to improve the quality in further versions. 
+Disambiguation mechanism requires a lot of training data. As of 0.14.0, performance if the disambiguation mechanism is much improved. If possible, switch to 0.14.0 or higher versions. We expect to improve the quality in further versions. 
 
 **Can I use it as a stemmer-lemmatizer?**
 
