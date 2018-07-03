@@ -158,7 +158,7 @@ builds the compound word.
 
   aşevi [A:CompoundP3sg; Roots:aş-ev]
 
-**Aorist_I and Aorist_A
+**Aorist_I and Aorist_A**
 
 Generally Present tense (Aorist) suffix has the form [Ir]; such as gel-ir, bul-ur, kapat-ır.
 But for most verbs with single syllable and compound verbs it forms as [Ar].
