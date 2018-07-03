@@ -176,3 +176,19 @@ If a verb does not obey the rule, related attribute should be written.
 
     affetmek [A:Voicing, Aorist_A]  // "affeder", not "affedir"
     bilmek [A:Aorist_I] // "bilir", not  "biler"
+
+**NoQuote**
+
+This attribute is used for formatting a word. If this is used, when a suffix is added to a Proper noun, no single quote is used as a separator. Such as "Türkçenin" not "Türkçe'nin"
+
+**Ext**
+
+This is mostly Zemberek internal attribute. Used for items that are not in official TDK dictionary
+
+**ImplicitDative**
+
+For some words implicitly contains Dative suffix. For example içeri and içeriye are the same.
+   
+    içeri [A:ImplicitDative]
+
+
