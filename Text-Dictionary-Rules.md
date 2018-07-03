@@ -121,7 +121,7 @@ Such as ret → red-di
 
     hat [A:Doubling] // no need to add NoVoicing because it is single syllable.
 
-** LastVowelDrop ** 
+**LastVowelDrop** 
 Last vowel before the last consonant drops in some words when a suffix starting with a vowel is appended.
 ağız → ağz-a, burun → burn-um, zehir → zehr-e.
 
@@ -144,3 +144,35 @@ For making a dictionary entry:
    ağız [A:LastVowelDrop]
    kavurmak [A:LastVowelDrop]
 
+**CompoundP3sg**
+
+This is for marking compound words that ends with third person possesive  suffix P3sg [+sI].
+Such as aşevi, balkabağı, zeytinyağı.
+
+These compound words already contains a suffix so their handling is different than other
+words. For example some suffixes changes the for of the root.
+Such as zeytinyağı → zeytinyağ-lar-ı atkuyruğu → atkuyruklu
+
+Dictionary entries are a little different. You need to specify root forms of the words that 
+builds the compound word.
+
+  aşevi [A:CompoundP3sg; Roots:aş-ev]
+
+**Aorist_I and Aorist_A
+
+Generally Present tense (Aorist) suffix has the form [Ir]; such as gel-ir, bul-ur, kapat-ır.
+But for most verbs with single syllable and compound verbs it forms as [Ar].
+Such as yap-ar, yet-er, hapsed-er. There are exceptions for this case, such as "var-ır".
+Below two represents the attributes for clearing the ambiguity. These attributes does not
+modify the root form.
+
+System automatically assumes a verb has A:Aorist_I form for multi syllable verbs and Aorist_I form
+for single syllable verb roots. Such as 
+
+    bulmak    // "bul-ur"
+    yapmak    // "yap-ar"
+
+If a verb does not obey the rule, related attribute should be written.
+
+    affetmek [A:Voicing, Aorist_A]  // "affeder", not "affedir"
+    bilmek [A:Aorist_I] // "bilir", not  "biler"
