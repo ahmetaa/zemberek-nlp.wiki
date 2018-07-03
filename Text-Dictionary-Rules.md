@@ -141,8 +141,8 @@ it would be nakit → nakd-a and lütuf → lütf-ün, which are not correct.
 
 For making a dictionary entry:
 
-   ağız [A:LastVowelDrop]
-   kavurmak [A:LastVowelDrop]
+    ağız [A:LastVowelDrop]
+    kavurmak [A:LastVowelDrop]
 
 **CompoundP3sg**
 
@@ -156,7 +156,7 @@ Such as zeytinyağı → zeytinyağ-lar-ı atkuyruğu → atkuyruklu
 Dictionary entries are a little different. You need to specify root forms of the words that 
 builds the compound word.
 
-  aşevi [A:CompoundP3sg; Roots:aş-ev]
+   aşevi [A:CompoundP3sg; Roots:aş-ev]
 
 **Aorist_I and Aorist_A**
 
