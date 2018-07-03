@@ -40,9 +40,68 @@ For all other types, Pos value must be written.
 
 However, defining pronouns externally may not work well because most pronoun suffix rules are handled in the code.
 
+There are primary and secondary POS values.
+
+Primary POS
+
+    Noun
+    Adjective (Adj)
+    Adverb (Adv)
+    Conjunction (Conj)
+    Interjection (Interj)
+    Verb
+    Pronoun (Pron)
+    Numeral (Num)
+    Determiner (Det)
+    PostPositive (Postp)
+    Question (Ques) // Only "mi, mu.."
+    Duplicator (Dup) // çıtır, şırıl etc.
+    Punctiation (Punc)
+
+Secondary POS
+
+    Demons DemonstrativePron
+    Time Time
+    QuantitivePron (Quant)
+    QuestionPron (Ques)
+    ProperNoun (Prop)
+    Abbreviation  
+    RegulaAbbreviation    
+    PersonalPron (Pers)
+    ReflexivePron (Reflex)
+    None
+    Ordinal (Ord)
+    Cardinal (Card)
+    Percentage (Percent)
+    Ratio
+    Distribution (Dist)
+
+
+
 ## Attributes 
 
-You do not need to add `Voicing` attribute to nouns or adjectives that ends voiceless consonants. For example for word `kitap` System automatically assumes this is a noun and because it ends with `p` it has Voicing attribute. But for single syllable words, system automatically add `NoVoicing` attribute.
+**Voicing and NoVoicing**
+In Turkish,  if last letter of a word or suffix is a stop consonant (tr: süreksiz sert sessiz), and a
+suffix that starts with a vowel is appended to that word, last letter changes.
+This is called voicing. Changes are p-b, ç-c, k-ğ, t-d, g-ğ.
+Such as kitap → kitab-a, pabuç → pabuc-u, cocuk → cocuğ-a, hasat → hasad-ı
+
+It also applies to some verbs: et→ed-ecek. But for verb roots, only ‘t’ endings are voiced.
+And most suffixes: elma-cık→elma-cığ-ı, yap-acak→yap-acağ-ım.
+
+When a word ends with ‘nk‘, then ‘k’ changes to ‘g’ instead of ‘ğ’.
+Such as cenk → ceng-e, çelenk → çeleng-i
+
+For some loan words, g-ğ change occurs. psikolog → psikoloğ-a
+
+Usually if the word has only one syllable, rule does not apply.
+Such as turp → turp-u, kat → kat-a, kek → kek-e, küp → küp-üm.
+But this rule has some exceptions as well: harp → harb-e
+
+Some multi syllable words also do not obey this rule.
+Such as taksirat → taksirat-ı, kapat → kapat-ın
+
+For making a dictionary entry, you do not need to add `Voicing` attribute to nouns or adjectives that ends voiceless consonants. For example for word `kitap` System automatically assumes this is a noun and because it ends with `p` it has Voicing attribute. But for single syllable words, system automatically add `NoVoicing` attribute.
 
     kitap --> assumes "kitap [P:Noun; A:Voicing]". Allows "kitaba"
     top   --> assumes "top [P:Noun; A:NoVoicing]". Prevents "toba"
@@ -52,4 +111,36 @@ If default behavior is wrong for a word, "Voicing" or "NoVoicing" attributes mus
     bulut [A:NoVoicing]  --> to prevent `buludu`
     turp [A:Voicing]     --> to allow `turbu`
 
+**InverseHarmony** : For some loan words, suffix vowel harmony rules does not apply. This usually happens in some loan words. Such as saat-ler and alkol-ü
     
+    saat [A:InverseHarmony,NoVoicing]
+    
+**Doubling** When a suffix that starts with a vowel is added to some words, last letter is doubled.
+Such as hat → hat-tı. If last letter is also changed by the appended suffix, transformed letter is repeated.
+Such as ret → red-di    
+
+    hat [A:Doubling] // no need to add NoVoicing because it is single syllable.
+
+** LastVowelDrop ** 
+Last vowel before the last consonant drops in some words when a suffix starting with a vowel is appended.
+ağız → ağz-a, burun → burn-um, zehir → zehr-e.
+
+Some words have this property optionally. Both omuz → omuz-a, omz-a are valid. Sometimes
+different meaning of the words effect the outcome such as oğul-u and oğl-u. In first case
+"oğul" means "group of bees", second means "son".
+
+Some verbs obeys this rule. kavur → kavr-ul. But it only happens for passive suffix.
+It does not apply to other suffixes. Such as kavur→kavur-acak, not kavur-kavracak
+
+When a vowel is dropped, the form of the suffix to be appended is determined by the original
+form of the word, not the form after vowel is dropped.
+Such as nakit → nakd-e, lütuf → lütf-un.
+
+If we were to apply the vowel harmony rule after the vowel is dropped,
+it would be nakit → nakd-a and lütuf → lütf-ün, which are not correct.
+
+For making a dictionary entry:
+
+   ağız [A:LastVowelDrop]
+   kavurmak [A:LastVowelDrop]
+
