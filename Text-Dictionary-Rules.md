@@ -191,4 +191,18 @@ For some words implicitly contains Dative suffix. For example içeri and içeriy
    
     içeri [A:ImplicitDative]
 
+## Pronunciation
 
+Suffixes are added to foreign words or abbreviations by their pronunciation. For example `Google'a` or `Facebook'un`. System cannot determine phonetic rules from the surface form of the words. For those words, pronunciation value should be defined.
+
+    Google [Pr:gugıl]
+    A101 [P:Abbrv; Pr:ayüzbir]
+
+For multiple pronunciations, for now a workaround may work.
+   
+    Bmw [Pr:bemeve] 
+    Bmw [Pr:biemdabılyu; Ref:Bmw; Index:2] 
+
+Here second Bmw is referring to first Bmw so that only that root is actually valid. Index value is necessary for system to decide which reference value to use.
+
+TODO: This mechanism needs to be improved. 
