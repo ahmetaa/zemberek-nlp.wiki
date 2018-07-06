@@ -35,9 +35,12 @@ Many Turkish words are highly ambiguous. A single word can have 2 to 10 correct 
 
 For resolving ambiguity, a simple machine learning mechanism is trained with hand tagged sentences. It uses context words and their analyses to determine the correct result. 
 
-**Why is disambiguation not working well?**
+**Why does disambiguation fails in some cases?**
 
-Disambiguation mechanism requires a lot of training data. As of 0.14.0, performance if the disambiguation mechanism is much improved. If possible, switch to 0.14.0 or higher versions. We expect to improve the quality in further versions. 
+Like all data driven statistical systems, disambiguation mechanism may produce wrong results. 
+Besides, morphological disambiguation is a hard problem. You need a lot of training data for algorithms to generate good models. Generating training data is a time consuming process. 
+
+However, as of 0.14.0, performance of the disambiguation mechanism is much improved. If possible, switch to 0.14.0 or higher versions. We expect to improve the quality in further versions by adding more data. 
 
 **Can I use it as a stemmer-lemmatizer?**
 
