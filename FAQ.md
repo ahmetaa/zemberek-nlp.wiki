@@ -97,6 +97,7 @@ Zemberek uses a different approach and uses a graph that is created programatica
 There are many tools for Turkish NLP available. Some are:
 
 - Kemal Oflazer's command line parser
+- Olcay Taner Yıldız's [NLP Toolkit](http://haydut.isikun.edu.tr/nlptoolkit.html)
 - [Haşim Sak's](https://www.cmpe.boun.edu.tr/~hasim/) morphological parser and disambiguator.
 - Çağrı Çöltekin's [TRmorph](https://github.com/coltekin/TRmorph).
 - Ali Ok's [trnltk-java](https://github.com/aliok/trnltk-java)
