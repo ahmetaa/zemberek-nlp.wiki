@@ -2,9 +2,9 @@
 
 Zemberek-NLP 0.15.0 sürümü ile gelen en büyük değişiklik metin sınıflandırma (text classification) modülünün eklenmesi oldu. Bu modül doküman kategorisi bulma, duygu analizi ya da spam tespiti gibi farklı amaçlarla kullanılabilir.
 
-Bu özelliği eklemek için olduça meşakkatli bir iş yaparak C++ ile geliştirilen fastText kütüphanesini Java'ya taşıdık. Aslında fastText kütüphanesi kendi başına da kullanılabilirdi ama çalışma anında doğrudan sınıflandırıcıya erişme ve biraz da sistemin iç yapısını öğrenme adına bu yolu seçtik. Elbette kredinin çoğu fastText projesi yazarlarının.
+Bu özelliği eklemek için oldukça meşakkatli bir iş yaparak C++ ile geliştirilen [fastText](https://fasttext.cc/) kütüphanesini Java'ya taşıdık. Aslında fastText kütüphanesi kendi başına da kullanılabilirdi ama çalışma anında doğrudan sınıflandırıcıya erişme ve biraz da sistemin iç yapısını öğrenme adına bu yolu seçtik. Bu yazıdaki işlemlerin büyük kısmı fastText kütüphanesi kullanılarak da yapılabilir. 
 
-Bu yeni özelliği bir örnek ile açıklamaya çalışacağız (Orijinal fastText proje sayfasında da benzer bir eğitim dokümanı var)
+Sonraki kısımlarda metin sınıflandırma işlemini bir örnek ile açıklayacağız (Orijinal fastText proje sayfasında da benzer bir [eğitim dokümanı](https://fasttext.cc/docs/en/supervised-tutorial.html) var)
 
 ## Veri 
 
