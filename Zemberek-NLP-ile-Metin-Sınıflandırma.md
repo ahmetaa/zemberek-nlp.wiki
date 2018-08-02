@@ -120,7 +120,7 @@ Tüm bu işlemleri aynı anda yapan bir örnek kodu examples modülündeki NewsT
 | Tokenization + Küçük Harf   |   73,5   | 
 | Tokenization + Küçük Harf + 2-gram  |   77,7   |
 | Kelime gövdesi + Küçük Harf + 2-gram  |   80   |
-
+| Kelime gövdesi + Küçük Harf + 2-gram (küçük model)  |   79,6   |
 ## API ile sınıflandırma
 
 Oluşan sınıflandırma modellerine API ile erişim mümkündür. Örneğin:
