@@ -122,7 +122,7 @@ Sınıflandırma mekanizmasının bir sorunu model boyutunun çok büyük olmas�
 
 ## Örnek Uygulama
 
-Bu yazıdaki çalışmanın bir benzerini examples modülündeki [NewsTitleCategoryFinder](https://github.com/ahmetaa/zemberek-nlp/blob/master/examples/src/main/java/zemberek/examples/classification) sınıfında bulabilirsiniz. `main` metodundaki veri seti yolunu kendi sisteminizdeki veri seti ile değiştirerek çalıştırdığınızda tokenization ve kelime gövdesi verilerinin üretimi, eğitim ve test seti üretme, model küçültme ve test işlemlerini yapacaktır. 
+Bu yazıdaki çalışmanın bir benzerini examples modülündeki [NewsTitleCategoryFinder](https://github.com/ahmetaa/zemberek-nlp/blob/master/examples/src/main/java/zemberek/examples/classification) sınıfında bulabilirsiniz. `main` metodundaki veri seti yolunu kendi sisteminizdeki veri seti ile değiştirerek çalıştırdığınızda tokenization ve kelime gövdesi verilerinin üretimi, eğitim ve test seti üretme, model küçültme ve test işlemlerini yapacaktır. Oluşan tüm dosyalar veri seti ile aynı dizine yazılır.
 
 ## API ile sınıflandırma
 
