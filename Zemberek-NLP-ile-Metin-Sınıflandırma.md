@@ -110,8 +110,6 @@ Sınıflandırma mekanizmasının bir sorunu model boyutunun çok büyük olmas�
 
 çalıştırıldığında **lemmas.model** dosyasının yanında bir de **lemmas.model.q** dosyası üretilecektir. Artık sınıflandırma için istenirse bu dosya da kullanılabilir. Orijinal model dosyası 400 MB iken küçültme işleminden geçirilen model dosyası 1 MB boyutunda oluşuyor. Bu model ile test yapıldığında  **%79,6**  başarım değeri elde ediliyor.
 
-Tüm bu işlemleri aynı anda yapan bir örnek kodu examples modülündeki NewsTitleCategoryFinder sınıfında görebilirsiniz. Sadece main fonksiyon içerisinde ilk ham veri setinin yolunu vermeniz yeterli. Sistem tokenize ve lemma veri setlerini üretip testleri yapıyor ve sonuçlarını aynı dizine yazıyor.
-
 ## Başarım özeti
 
 |  Veri      | %Başarım  |
