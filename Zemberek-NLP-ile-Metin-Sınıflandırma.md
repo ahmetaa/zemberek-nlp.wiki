@@ -121,6 +121,11 @@ Tüm bu işlemleri aynı anda yapan bir örnek kodu examples modülündeki NewsT
 | Tokenization + Küçük Harf + 2-gram  |   77,7   |
 | Kelime gövdesi + Küçük Harf + 2-gram  |   80   |
 | Kelime gövdesi + Küçük Harf + 2-gram (küçük model)  |   79,6   |
+
+## Örnek Uygulama
+
+Bu yazıdaki çalışmanın bir benzerini examples modülündeki [NewsTitleCategoryFinder](https://github.com/ahmetaa/zemberek-nlp/blob/master/examples/src/main/java/zemberek/examples/classification) sınıfında bulabilirsiniz. `main` metodundaki veri seti yolunu kendi sisteminizdeki veri seti ile değiştirerek çalıştırdığınızda tokenization ve kelime gövdesi verilerinin üretimi, eğitim ve test seti üretme, model küçültme ve test işlemlerini yapacaktır. 
+
 ## API ile sınıflandırma
 
 Oluşan sınıflandırma modellerine API ile erişim mümkündür. Örneğin:
