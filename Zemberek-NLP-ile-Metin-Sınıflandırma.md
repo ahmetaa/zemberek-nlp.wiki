@@ -90,22 +90,22 @@ Metin sınıflandırma işlemini terminalden girilen kendi verilerimizle de dene
 
 Sonrasında kullanıcının girdiği her haber başlığı için sistem en iyi üç tahminde bulunur. Örneğin:
 
-`    Preprocessing type = LEMMA`
-    `Enter sentence:`
-    `Beşiktaş berabere kaldı`
+    Preprocessing type = LEMMA
+    Enter sentence:
+    Beşiktaş berabere kaldı
     
-    `Processed Input = beşiktaş berabere kal`
-    `Predictions   = spor (0.000010), türkiye (-11.511991), teknoloji (-11.512634)`
+    Processed Input = beşiktaş berabere kal
+    Predictions   = spor (0.000010), türkiye (-11.511991), teknoloji (-11.512634)
 
-    `Turp her derde deva`
-    `Processed Input = turp her dert deva`
-    `Predictions   = sağlık (-0.002959), kaliteli_yaşam (-7.008953), ekonomi (-7.610506)`
+    Turp her derde deva
+    Processed Input = turp her dert deva
+    Predictions   = sağlık (-0.002959), kaliteli_yaşam (-7.008953), ekonomi (-7.610506)
 
 ## Model küçültme
 
 Sınıflandırma mekanizmasının bir sorunu model boyutunun çok büyük olması. Bunun için de fastText kütüphanesini geliştirenler kuantalama ve kırpma mekanizması geliştirmişler. Model üretilirken girilen iki parametre ile model boyutu yüzlerce kat küçültülebiliyor. Bu durumda başarımda küçük bir düşme yaşanabiliyor. Örneğin:
 
-`$ java -jar zemberek-full.jar TrainClassifier -i lemmas.train -o lemmas.model -ec 50 -lr 0.1 --wordNGrams 2 --applyQuantization --cutOff 25000`
+    $ java -jar zemberek-full.jar TrainClassifier -i lemmas.train -o lemmas.model -ec 50 -lr 0.1 --wordNGrams 2 --applyQuantization --cutOff 25000
 
 çalıştırıldığında lemmas.model dosyasının yanında bir de lemmas.model.q dosyası üretilecektir. Artık sınıflandırma için istenirse bu dosya da kullanılabilir. Orijinal model dosyası 400 MB iken küçültme işleminden geçirilen model dosyası 1 MB boyutunda oluşuyor. Bu model ile test yapıldığında  0.796  başarım değeri elde ediliyor.
 
