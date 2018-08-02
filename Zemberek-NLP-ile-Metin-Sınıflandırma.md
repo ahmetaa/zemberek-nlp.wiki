@@ -8,7 +8,7 @@ Sonraki kısımlarda metin sınıflandırma işlemini bir örnek ile açıklayac
 
 ## Veri 
 
-Amacımız sadece gazete haber başlıklarına bakarak kategorisini bulmak. Bunun için 2017 yılında bir internet haber sitesinden indirilen haberlerin başlıklarından üretilen bir veri setini kullanacağız ( **news-title-category-set** dosyasını indirebilirsiniz). Veride her satırda bir haber başlığı ve haberin kategorisi yer alıyor. Bazı satırlar:
+Amacımız sadece gazete haber başlıklarına bakarak kategorisini bulmak. Bunun için 2017 yılında bir internet haber sitesinden indirilen haberlerin başlıklarından üretilen bir veri setini kullanacağız ( **news-title-category-set** dosyasını [şu bağlantıdan](https://drive.google.com/drive/folders/1JBPExAeRctAXL2oGW2U6CbqfwIJ84BG7) indirebilirsiniz). Veride her satırda bir haber başlığı ve haberin kategorisi yer alıyor. Bazı satırlar:
 
     __label__magazin Jackie Chan'a yapmadıklarını bırakmadılar!
     __label__spor Fenerbahçe Akhisar'da çok rahat kazandı 
