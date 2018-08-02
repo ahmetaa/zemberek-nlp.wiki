@@ -112,6 +112,15 @@ Sınıflandırma mekanizmasının bir sorunu model boyutunun çok büyük olmas�
 
 Tüm bu işlemleri aynı anda yapan bir örnek kodu examples modülündeki NewsTitleCategoryFinder sınıfında görebilirsiniz. Sadece main fonksiyon içerisinde ilk ham veri setinin yolunu vermeniz yeterli. Sistem tokenize ve lemma veri setlerini üretip testleri yapıyor ve sonuçlarını aynı dizine yazıyor.
 
+## Başarım özeti
+
+|  Veri      | %Başarım  |
+|------------|-----------|
+| Ham Veri                   |   71,8   | 
+| Tokenization + Küçük Harf   |   73,5   | 
+| Tokenization + Küçük Harf + 2-gram  |   77,7   |
+| Kelime gövdesi + Küçük Harf + 2-gram  |   80   |
+
 ## API ile sınıflandırma
 
 Oluşan sınıflandırma modellerine API ile erişim mümkündür. Örneğin:
