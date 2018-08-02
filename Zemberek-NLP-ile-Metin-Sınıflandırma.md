@@ -64,9 +64,11 @@ Modeli tekrar üretip test yaptığımızda sonuç:
     
     P@1: 0.777  R@1: 0.777
 
+Bulma oranı **%77,7'ye** çıktı.
+
 ## Kelime yerine kelime gövdesi kullanmak
 
-Bulma oranı **%77,7'ye** çıktı. Daha da iyi bir sonuç elde etmek için kelimenin yerine en uzun kelime gövdelerini kullanan bir veri seti üretmeyi deneyebiliriz. Bunun için aynı bağlantıdaki **news-title-category-set.lemma** setini indirelim. Bu durumda veri aşağıdaki gibi olabilir.
+ Daha da iyi bir sonuç elde etmek için kelimenin yerine en uzun kelime gövdelerini kullanan bir veri seti üretmeyi deneyebiliriz. Bunun için aynı bağlantıdaki **news-title-category-set.lemma** setini indirelim. Bu durumda veri aşağıdaki gibi olabilir.
 
     __label__magazin jackie chan yapmadık bırak
     __label__spor fenerbahçe akhisar çok rahat kazan
