@@ -104,7 +104,7 @@ Sonrasında kullanıcının girdiği her haber başlığı için sistem en iyi �
 
 ## Model küçültme
 
-Sınıflandırma mekanizmasının bir sorunu model boyutunun çok büyük olması. Bunun için de fastText kütüphanesi  kuantalama ve kırpma mekanizması sağlıyor. Model üretilirken girilen iki parametre ile model boyutu yüzlerce kat küçültülebiliyor. Bu durumda başarımda küçük bir düşme yaşanabiliyor. Örneğin:
+Sınıflandırma mekanizmasının bir sorunu model boyutunun çok büyük olması. Bunun için fastText kütüphanesinin sunduğu kuantalama ve kırpma mekanizmasının kodunu da Java'ya taşıdık. Model üretilirken girilen iki parametre ile model boyutu yüzlerce kat küçültülebiliyor. Bu durumda başarımda küçük bir düşme yaşanabiliyor. Örneğin:
 
     $ java -jar zemberek-full.jar TrainClassifier -i lemmas.train -o lemmas.model -ec 50 -lr 0.1 --wordNGrams 2 --applyQuantization --cutOff 25000
 
