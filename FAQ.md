@@ -92,7 +92,7 @@ Most Turkish morphological parsing tools use an FST (Finite state transducer). O
 
 Zemberek uses a different approach and uses a graph that is created programatically. It is slower but programming gives more flexibility. 
 
-** Can I use Zemberek-NLP in a commercial product ? **
+**Can I use Zemberek-NLP in a commercial product ?**
 
 Yes, as long as abiding the distribution requirements of [Apache 2.0 license](https://www.apache.org/licenses/LICENSE-2.0), you can use Zemberek source or binaries even in closed sourced commercial projects. 
 
