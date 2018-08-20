@@ -15,7 +15,7 @@ This will create a directory `zemberek-nlp`
 
 **From IDE** 
 
-If you use Indellij IDEA, opening the pom.xml file in the main directory is enough. Upon opening the project, it will take some time to download dependencies with maven. One download is finished, trying to rebuild project from IDE menu will **fail**. Because some modules uses auto-generated code from protocol buffers. Therefore first, user needs to select `compile` from the `zemberek-nlp (root)` module on the maven window at the right. 
+If you use Indellij IDEA, opening the pom.xml file in the main directory is enough. Upon opening the project, it will take some time to download dependencies with maven. Once download is finished, trying to rebuild project from IDE menu will **fail**. Because some modules uses auto-generated code from protocol buffers. Therefore first, user needs to select `compile` from the `zemberek-nlp (root)` module on the maven window at the right. 
 
 ![IDE Maven Compile](https://github.com/ahmetaa/zemberek-nlp/blob/master/dev/site/images/zemberek-maven-compile.png)
 
