@@ -6,13 +6,15 @@
 
 ## Download Code
 
-If you intend to work on code and make changes, create a fork from Github page (Check top right corner of the project page).
+If you intend to work on code and make changes, create a fork from Github page (Check top right corner of the project page). 
 
 Use git for cloning the code to local computer. For Ubuntu:
 
-     git clone [your fork something like https://github.com/ahmetaa/zemberek-nlp.git]
+     git clone [your fork git link]
 
-This will create a directory `zemberek-nlp`
+This will create a directory `zemberek-nlp`. if you just want to explore the code, you can use: 
+
+     git clone https://github.com/ahmetaa/zemberek-nlp.git
 
 ## Open project with IntelliJ IDEA
 
