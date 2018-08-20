@@ -41,6 +41,6 @@ Just like above, use `package` from maven window on the right and from zemberek-
 
 Module Jar files will be in several places. But for convenience they are copied to `dependencies` directory. However, the `zemberek-full.jar` will not be there. For that check the `all/target` directory.
 
-For testing if it is working, try this from console:
+For testing if it is working, copy the zemberek-full.jar to a convenient directory and after going there from console, try:
 
      java -jar zemberek-full.jar MorphologyConsole
