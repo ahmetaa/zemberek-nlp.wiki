@@ -2,26 +2,42 @@
 
 * Java Development Kit 8 or higher. Open JDK or Oracle JDK can be used.
 * Maven. For Ubuntu users, use `sudo apt-get install maven`
+* Git
 
 ## Download Code
 
+If you intend to work on code and make changes, create a fork from Github page (Check top right corner of the project page).
+
 Use git for cloning the code to local computer. For Ubuntu:
 
-     git clone https://github.com/ahmetaa/zemberek-nlp.git
+     git clone [your fork something like https://github.com/ahmetaa/zemberek-nlp.git]
 
 This will create a directory `zemberek-nlp`
 
 ## Open project with IntelliJ IDEA
 
-If you use Indellij IDEA, opening the pom.xml file in the main directory is enough. Upon opening the project, it will take some time to download dependencies with maven. User also may need to point the installed JDK directory. For Ubuntu, if system wide JDK is used, it usually stays in `/usr/lib/jvm/[java-8-oracle or something else]` directory. Here is a screenshot of the project:
+Here are the steps for opening the project:
 
+* Start IDE. 
+* Select `Open` from `File` menu and choose `[zemberek-nlp]/pom.xml` file. 
+* Select open as project in from the dialog. 
+* it will take some time to download dependencies with maven and index librariees. User also may need to point the installed JDK directory. For Ubuntu, if system wide JDK is used, it usually stays in `/usr/lib/jvm/[java-8-oracle or something else]` directory. 
 
+Here is a screenshot of the project after initial opening:
+
+![Main IDE page](https://github.com/ahmetaa/zemberek-nlp/blob/master/dev/site/images/zemberek-ide-main.png)
 
 ## Compile 
 
 **From IDE** 
 
- Once download is finished, trying to rebuild project from IDE menu will **fail**. Because some modules uses auto-generated code from protocol buffers. Therefore first, user needs to select `compile` from the `zemberek-nlp (root)` module on the maven window at the right. 
+Once download is finished, trying to rebuild project from IDE menu 'Build - Rebuild All' will **fail** with errors like:
+
+     Error:(25, 41) java: package zemberek.morphology.lexicon.proto does not exist
+     Error:(26, 54) java: package zemberek.morphology.lexicon.proto.LexiconProto does not exist
+     Error:(31, 48) java: package LexiconProto does not exist 
+
+Because some modules uses auto-generated code from protocol buffers. Therefore first, user needs to select `compile` from the `zemberek-nlp (root)` module on the maven window at the right. 
 
 ![IDE Maven Compile](https://github.com/ahmetaa/zemberek-nlp/blob/master/dev/site/images/zemberek-maven-compile.png)
 
@@ -51,6 +67,10 @@ For testing if it is working, copy the zemberek-full.jar to a convenient directo
 
      java -jar zemberek-full.jar MorphologyConsole
 
-## Changing Dictionary
+## Changing Dictionaries
 
 If user needs to change internal dictionary files, a binary dictionary needs to be re-generated. For this, go to DictionarySerializer class (From IDE, use shift-shift or CTRL-N for finding it. It is located in `[project-root]/morphology/src/main/java/zemberek/morphology/lexicon/` directory. Just run the class by right clicking on the editor screen and run. This will re-create the `[project-root]/morphology/src/main/resources/tr/lexicon.bin` file.
+
+## Changing Code Style
+
+Zemberek uses Google coding style (two space indentation etc.). If user wants to adapt this, select `Scheme` on the top of the from `Settings -> Code Style` settings. And use the `intellij-java-google-style.xml` file in `[zemberek-nlp]/dev` folder.
