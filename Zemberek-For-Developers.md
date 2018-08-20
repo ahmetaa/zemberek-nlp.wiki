@@ -33,7 +33,7 @@ Here is a screenshot of the project after initial opening:
 
 **From IDE** 
 
-Once download is finished, trying to rebuild project from IDE menu 'Build - Rebuild All' will **fail** with errors like:
+Once opening and initial maven downloads and indexing is finished, trying to rebuild project from IDE menu 'Build - Rebuild All' will **fail** with errors like:
 
      Error:(25, 41) java: package zemberek.morphology.lexicon.proto does not exist
      Error:(26, 54) java: package zemberek.morphology.lexicon.proto.LexiconProto does not exist
