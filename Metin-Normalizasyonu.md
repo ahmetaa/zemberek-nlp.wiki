@@ -17,7 +17,9 @@ Sonuçta elimizde üç liste oluşur (ihmal edilen kelimeleri kullanmıyoruz).
 - Yanlış
 - Muhtemelen Yanlış
 
-## Hatalı kelime karşılık tablosunun bulunması
+## Hatalı kelime karşılık aday tablosunun bulunması
+
+### İki taraflı ağ üzerinde rasgele yürüme
 
 Hatalı kelimelerin yerine gelebilecek doğru keliemlerin bulunması için yapılan işlerden birisi özel bir graf üzerinde rasgele yürüme algoritmasının işletilmesidir. Bu oldukça yüksek işlem gücü ve bellek gerektiren bir iştir. 
 Bunun için kelime listelerinin çıkarıldığı derlemler ve üretilen kelime listeleri kullanılır. Derlemler baştan sonra taranır. Paragraflar cümlelere ayrılır. Her cümle içindeki kelimelerin sıra ile taranır. Eğer bir kelime kelime listelerinin birine dahilse, bağlama bakılır. Bağlam, farklı şeyler olabilir. Örneğin kelimenin sol ve sağındaki kelimeler olsun. "Bu akşam baılk var !" cümlesi için kelime ve bağlamlar:
@@ -27,7 +29,7 @@ Bunun için kelime listelerinin çıkarıldığı derlemler ve üretilen kelime 
      baılk: akşam,var
      var: baılk,!
 
-sonra bir bağlam-kelime ağı çıkarılır. Bu iki taraflı bir ağ olarak düşünülebilir. Sol tarafta bağlamlar, sağ tarafta kelimeler. Her bağlamdan o bağlam içinde geçen kelime düğümlerine bir bağlantı vardır. Bu bağlantının değeri ise o kelimenin o bağlamda kaç kez geçtiği bilgisidir. 
+sonra çift taraflı (bipartite) bir bağlam-kelime ağı çıkarılır. Sol tarafta bağlamlar, sağ tarafta kelimeler yer alır. Her bağlamdan o bağlam içinde geçen kelime düğümlerine bir bağlantı vardır. Bu bağlantının değeri ise o kelimenin o bağlamda kaç kez geçtiği bilgisidir. 
 
 Örneğin 
 
