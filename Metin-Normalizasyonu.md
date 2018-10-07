@@ -2,7 +2,7 @@
 
 Eldeki derlemler iki gruba ayrılır. Haber, kitap, alt-yazı türü derlemler temiz (clean), forum, tweet türü derlemler gürültülü (noisy) olacak şekilde.
 
-Daha sonta morfolojik analiz kullanarak her iki derlem için doğru (correct) ve yanlış (incorrect) kelime listeleri üretilir. Bunu yaparken morfolojik analiz aracı içindeki köy-mahalle isimlerini içeren kısmı iptal ettim. Rakamlar, url, hashtag vs ise ihmal edilen kelimeler (ignored) listesine girer. Listeye girmeden kelimeler küçük harfe dönüştürülür ve kesme işaretleri silinir. Listeler aynı zamanda frekans bilgisi de içerir. 
+Daha sonta morfolojik analiz kullanarak her iki derlem için doğru (correct) ve yanlış (incorrect) kelime listeleri üretilir. Bunu yaparken morfolojik analiz aracı içindeki hataya yol açabilecek bazı sözlükler iptal edilebilir. Rakamlar, url, hashtag vs ise ihmal edilen kelimeler (ignored) listesine girer. Listeye girmeden kelimeler küçük harfe dönüştürülür ve kesme işaretleri silinir. Listeler aynı zamanda frekans bilgisi de içerir. 
 
 Bu listelerden bazı yararlı veriler kurallar ve dil modeli kullanarak elde edilebilir.  
 
@@ -29,14 +29,19 @@ Bunun için kelime listelerinin çıkarıldığı derlemler ve üretilen kelime 
      baılk: akşam,var
      var: baılk,!
 
-sonra çift taraflı (bipartite) bir bağlam-kelime ağı çıkarılır. Sol tarafta bağlamlar, sağ tarafta kelimeler yer alır. Her bağlamdan o bağlam içinde geçen kelime düğümlerine bir bağlantı vardır. Bu bağlantının değeri ise o kelimenin o bağlamda kaç kez geçtiği bilgisidir. 
+sonra çift taraflı (bipartite) bir bağlam-kelime ağı çıkarılır. Sol tarafta bağlamlar, sağ tarafta kelimeler yer alır. Her bağlamdan o bağlam içinde geçen kelimelere bir bağlantı vardır. Bu bağlantının değeri ise o kelimenin o bağlamda kaç kez geçtiği bilgisidir. 
 
 Örneğin 
 
-    [akşam,var] --- 35 ---> ziyafet
-    [akşam,var] --- 12 ---> parti
-    [akşam,var] --- 5 ---> balık
-    [akşam,var] --- 1 ---> baılk
+    [akşam,var] --- 35 --- ziyafet
+    [akşam,var] --- 12 --- parti
+    [akşam,var] --- 5  --- balık
+    [akşam,var] --- 1  --- baılk
 
+Elbette aynı şey kelime sabit tutularak düşünülebilir.
 
+    [denizde,var] --- 12 --- balık
+    [çok,tuttum]  --- 12 --- balık
+    [akşam,var]   --- 5  --- balık
+    [hangi,taze]  --- 1  --- balık
 
