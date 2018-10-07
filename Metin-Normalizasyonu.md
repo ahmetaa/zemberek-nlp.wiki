@@ -22,18 +22,19 @@ Sonuçta elimizde üç liste oluşur (ihmal edilen kelimeleri kullanmıyoruz).
 Hatalı kelimelerin yerine gelebilecek doğru keliemlerin bulunması için yapılan işlerden birisi özel bir graf üzerinde rasgele yürüme algoritmasının işletilmesidir. Bu oldukça yüksek işlem gücü ve bellek gerektiren bir iştir. 
 Bunun için kelime listelerinin çıkarıldığı derlemler ve üretilen kelime listeleri kullanılır. Derlemler baştan sonra taranır. Paragraflar cümlelere ayrılır. Her cümle içindeki kelimelerin sıra ile taranır. Eğer bir kelime kelime listelerinin birine dahilse, bağlama bakılır. Bağlam, farklı şeyler olabilir. Örneğin kelimenin sol ve sağındaki kelimeler olsun. "Bu akşam baılk var !" cümlesi için kelime ve bağlamlar:
 
-Bu: <s>,akşam
-akşam: Bu,baılk
-baılk: akşam,var
-var: baılk,!
+     Bu: <s>,akşam
+     akşam: Bu,baılk
+     baılk: akşam,var
+     var: baılk,!
 
 sonra bir bağlam-kelime ağı çıkarılır. Bu iki taraflı bir ağ olarak düşünülebilir. Sol tarafta bağlamlar, sağ tarafta kelimeler. Her bağlamdan o bağlam içinde geçen kelime düğümlerine bir bağlantı vardır. Bu bağlantının değeri ise o kelimenin o bağlamda kaç kez geçtiği bilgisidir. 
 
 Örneğin 
 
-[akşam,var] --- 35 ---> ziyafet
-[akşam,var] --- 12 ---> parti
-[akşam,var] --- 5 ---> balık
-[akşam,var] --- 1 ---> baılk
+    [akşam,var] --- 35 ---> ziyafet
+    [akşam,var] --- 12 ---> parti
+    [akşam,var] --- 5 ---> balık
+    [akşam,var] --- 1 ---> baılk
+
 
 
