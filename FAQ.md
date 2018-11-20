@@ -60,7 +60,7 @@ After version 0.11.0 there is a simple spelling functionality available in [norm
 
 **Where is deasciifier functionality?**
 
-Currently zemberek-nlp does not offer deasciifier functionality. But there are several applications available in internet that use Deniz Yuret's deasciifier algorithm .
+Currently zemberek-nlp does not offer deasciifier functionality directly. But TurkishMorphology class can be configured to ignore diacritics symbols during analysis. There are several applications available in internet that use Deniz Yuret's deasciifier algorithm .
 
 **Can I detect languages?**
 
@@ -76,7 +76,7 @@ But feel free to use Turkish in issue section.
 
 We do not have extensions for external applications for now. But it is easy to write a Turkish stemmer or lemmatizer (There is already a [Lucene-Solr Turkish Analysis](https://github.com/iorixxx/lucene-solr-analysis-turkish) project available using different NLP tools.). 
 
-We have a plan to create a LibreOffice extension soon.
+There is a LibreOffice spell checker extension [available](https://github.com/COMU/zemberek-extension).
 
 **Can I use it in Android?**
 
@@ -110,7 +110,7 @@ There are many tools for Turkish NLP available. Some are:
 - Harun Reşit Zafer's [nuve](https://github.com/hrzafer/nuve)
 - Deniz Yüret's deasciifier and disambiguator.
 - Odtü-Sabancı Tree-bank 
-- Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools can be trained for Turkish.
+- Weka, Open-NLP, NLTK, Stanford NLP and many recent Neural Network based tools (Tensorflow, Pytorch etc.) can be trained for Turkish.
 
 **I want to know about Turkish Morphology**
 
