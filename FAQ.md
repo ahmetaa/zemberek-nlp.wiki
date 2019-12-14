@@ -1,3 +1,26 @@
+- [What is the state of the project?](#what-is-the-state-of-the-project-)
+- [What is the difference between Zemberek2 and Zemberek-NLP](#what-is-the-difference-between-zemberek2-and-zemberek-nlp)
+- [What is "Morphological Analysis"?](#what-is--morphological-analysis--)
+- [What is "Morphological Disambiguation"?](#what-is--morphological-disambiguation--)
+- [Why does disambiguation fails in some cases?](#why-does-disambiguation-fails-in-some-cases-)
+- [Can I use Zemberek-Nlp with Python?](#can-i-use-zemberek-nlp-with-python-)
+- [Can I use it as a stemmer-lemmatizer?](#can-i-use-it-as-a-stemmer-lemmatizer-)
+- [Can I add a new dictionary item programatically?](#can-i-add-a-new-dictionary-item-programatically-)
+- [Can I generate words?](#can-i-generate-words-)
+- [Where is word suggestion functionality?](#where-is-word-suggestion-functionality-)
+- [Where is deasciifier functionality?](#where-is-deasciifier-functionality-)
+- [Can I detect languages?](#can-i-detect-languages-)
+- [Why is the code in English?](#why-is-the-code-in-english-)
+- [What about Libre Office or Lucene-Solr extensions?](#what-about-libre-office-or-lucene-solr-extensions-)
+- [Can I use it in Android?](#can-i-use-it-in-android-)
+- [Why don't you use an FST tool?](#why-don-t-you-use-an-fst-tool-)
+- [Can I use Zemberek-NLP in a commercial product ?](#can-i-use-zemberek-nlp-in-a-commercial-product--)
+- [What are the alternatives ?](#what-are-the-alternatives--)
+- [I want to know about Turkish Morphology](#i-want-to-know-about-turkish-morphology)
+- [Why word "Zemberek"?](#why-word--zemberek--)
+- [Who are the one eyed mouse and hamster in the avatars?](#who-are-the-one-eyed-mouse-and-hamster-in-the-avatars-)
+
+
 ## What is the state of the project?
 
 We will try making a new release every 4-8 weeks if possible. As always, pull requests are welcome.
