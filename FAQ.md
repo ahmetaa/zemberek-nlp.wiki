@@ -47,7 +47,7 @@ However, as of 0.14.0, performance of the disambiguation mechanism is much impro
 
 There are two ways to use Zemberek-Nlp with Python. One is to access it natively from Python with `jpype`. @ozturkberkay's Git repository [Zemberek-Python-Examples](https://github.com/ozturkberkay/Zemberek-Python-Examples) provides working zemberek examples.
 
-Second alternative is yo use Zemberek-NLP's own gRrpc server. Here you need full zemberek jar file and run it with 
+Second alternative is to use Zemberek-NLP's own gRrpc server. Here you need full zemberek jar file and run it with 
 
      java -jar zemberek-full.jar StartGrpcServer
 
