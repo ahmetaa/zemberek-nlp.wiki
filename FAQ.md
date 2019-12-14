@@ -51,7 +51,7 @@ Second alternative is to use Zemberek-NLP's own gRrpc server. Here you need full
 
      java -jar zemberek-full.jar StartGrpcServer
 
-After that, you can access it server with provided Python files as explained [here](https://github.com/ahmetaa/zemberek-nlp/tree/master/grpc):
+After that, you can access it with provided Python files as explained [here](https://github.com/ahmetaa/zemberek-nlp/tree/master/grpc)
 
 ## Can I use it as a stemmer-lemmatizer?
 
