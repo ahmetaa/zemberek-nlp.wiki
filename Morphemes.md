@@ -2,7 +2,7 @@
 
 But this does not mean analysis results will match.
 
-Primary POS
+Primary POS (Part of Speech)
 
       Noun
       Adj Adjective
@@ -19,7 +19,7 @@ Primary POS
       Punc Punctiation
       Unk Unknown --> Zemberek specific
 
-Secondary POS
+Secondary POS (Part of Speech)
 
       Demons DemonstrativePron
       Time Time
