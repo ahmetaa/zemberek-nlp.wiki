@@ -8,7 +8,7 @@ This project is in maintenance mode.
 
 ## Should I use Zemberek-NLP?
 
-After the advance of deep neural networks, huge language models and mainstream machine learning tools, NLP applications has become more and more language independent. Powerful new models has enabled new techniques like transfer learning which yields very strong results even when training data is limited. Also with more data, the importance of language dependent information, such as morphology is diminished. Automatic sub word models replaced the need for rule based morphology. Therefore, for most tasks, Zemberek will not provide state of the art results. However, it still can be useful for preprocessing (tokenizations, sentence segmentation, lemmatizations etc.) or when creating a baseline for some applications.
+After the advance of deep neural networks, huge language models and mainstream machine learning tools, NLP applications has become more and more language independent. Powerful new models has enabled new techniques like transfer learning which yields very strong results even when training data is limited. Also with more data, the importance of language dependent information, such as morphology is diminished. Statistical sub word models replaced the need for rule based morphology. Therefore, for most tasks, Zemberek will not provide state of the art results. However, it still can be useful for preprocessing (tokenizations, sentence segmentation, lemmatizations etc.) or when creating a baseline for some applications.
 
 ## What is the difference between Zemberek2 and Zemberek-NLP
 
