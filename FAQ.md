@@ -1,7 +1,14 @@
+## What is Zemberek-NLP
+
+This is a project that provides some basic tools for Turkish NLP applications.
 
 ## What is the state of the project?
 
-We will try making a new releases every 3-6 moths if possible. As always, pull requests are welcome.
+This project is in maintenance mode.
+
+## Should I use Zemberek-NLP?
+
+After the advance of deep neural networks, huge language models and mainstream machine learning tools, NLP applications has become more and more language independent. With more data, the importance of language dependent information, such as morphology is diminished. Therefore, for most tasks, Zemberek will not provide state of the art results. However, it still can provide useful tools for preprocessing (tokenizations, sentence segmentation, lemmatizations etc.) or when creating a baseline for some applications.
 
 ## What is the difference between Zemberek2 and Zemberek-NLP
 
