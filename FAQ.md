@@ -8,7 +8,7 @@ This project is in maintenance mode.
 
 ## Should I use Zemberek-NLP?
 
-For most high level NLP tasks, Zemberek will not provide state of the art results comparing with modern language independent tools. However, for Turkish it still can be useful for preprocessing (tokenizations, sentence segmentation, lemmatizations etc.) or when creating a baseline for some applications.
+For most NLP tasks, Zemberek will probably not provide state of the art results comparing with modern NLP tools. However, it still can be useful for preprocessing of Turkish text (tokenizations, sentence segmentation, lemmatizations etc.) and when creating a baseline for some applications.
 
 ## What is the difference between Zemberek2 and Zemberek-NLP
 
